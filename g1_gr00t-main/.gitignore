@@ -1,0 +1,113 @@
+# Large files and directories that should not be tracked
+# (These would cause git push failures due to size limits)
+
+# Large asset files (USD files are typically large)
+*.usd
+*.urdf
+*.zip
+*.tar.gz
+*.tar.bz2
+
+# Video files and media
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.gif
+*.webm
+
+# Large datasets and model files
+datasets/
+**/datasets/
+demo_data/
+**/demo_data/
+*.pkl
+*.h5
+*.hdf5
+*.npz
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.model
+
+# Build artifacts and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Wandb and experiment tracking
+wandb/
+.wandb/
+
+# Hydra configs
+.hydra/
+
+# Output directories
+output/
+eval_output/
+eval-result/
+
+# Node modules (if any)
+node_modules/
+
+# Large binary files
+*.so
+*.dll
+*.dylib
